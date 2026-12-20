@@ -230,7 +230,7 @@ It is fun, and strict-sense fun should have no deadlines, even if I am doing it 
 Clone it, create its conda environment, and call it as a shell script.
 A help printout for arguments (using &lt;a href=&#34;https://docs.python.org/3/library/argparse.html&#34;&gt;argparse&lt;/a&gt;) can be accessed with flag -h.
 Being a prototype, the next changes are likely to break current behaviour and syntax.&lt;/p&gt;
-&lt;p&gt;Head over to the repository for any further information: &lt;a href=&#34;https://github.com/apasto/decorrelate-grids&#34;&gt;apasto/decorrelate-grids&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Head over to the repository for any further information: &lt;a href=&#34;https://github.com/apasto/decorrelate-grids&#34;&gt;decorrelate-grids/decorrelate-grids&lt;/a&gt;.&lt;/p&gt;
 </description>
     </item>
     
