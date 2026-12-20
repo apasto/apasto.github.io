@@ -226,11 +226,11 @@ All due credits for the idea to my colleague &lt;a href=&#34;https://github.com/
 This seemed a good opportunity to write a Python module and learn how to package it, while working on it at a slower pace - something which is unlikely to happen with my own research work.
 It is fun, and strict-sense fun should have no deadlines, even if I am doing it to incidentally learn something.&lt;/p&gt;
 &lt;p&gt;While I could not find anything ready made already available (if that is not the case, let me know!), the idea on its own is not novel. Some specific application could be novel, indeed, thus let&amp;rsquo;s hope this turns helpful for someone else&amp;rsquo;s purposes.&lt;/p&gt;
-&lt;p&gt;At the current &amp;ldquo;concept stage&amp;rdquo; (let&amp;rsquo;s tag it as &lt;a href=&#34;https://github.com/apasto/decorrelate-grids/releases/tag/v0.1.0-alpha&#34;&gt;v0.0.1-alpha&lt;/a&gt;) it is a working prototype.
+&lt;p&gt;At the current &amp;ldquo;concept stage&amp;rdquo; (let&amp;rsquo;s tag it as &lt;a href=&#34;https://github.com/decorrelate-grids/decorrelate-grids/releases/tag/v0.1.0-alpha&#34;&gt;v0.0.1-alpha&lt;/a&gt;) it is a working prototype.
 Clone it, create its conda environment, and call it as a shell script.
 A help printout for arguments (using &lt;a href=&#34;https://docs.python.org/3/library/argparse.html&#34;&gt;argparse&lt;/a&gt;) can be accessed with flag -h.
 Being a prototype, the next changes are likely to break current behaviour and syntax.&lt;/p&gt;
-&lt;p&gt;Head over to the repository for any further information: &lt;a href=&#34;https://github.com/apasto/decorrelate-grids&#34;&gt;decorrelate-grids/decorrelate-grids&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Head over to the repository for any further information: &lt;a href=&#34;https://github.com/decorrelate-grids/decorrelate-grids&#34;&gt;decorrelate-grids/decorrelate-grids&lt;/a&gt;.&lt;/p&gt;
 </description>
     </item>
     
